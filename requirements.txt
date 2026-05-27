@@ -1,0 +1,1 @@
+pip install fastapi aiosqlite uvicorn sqlmodel pydantic-settings python-jose[cryptography] passlib[bcrypt]
